@@ -1,90 +1,61 @@
-# Hi, I'm Lucian Irimie 👋
+# Lucian Irimie
 
-**Technical Program Manager | Enterprise Platforms | Delivery Governance & AI Transformation**
+**Technical Program Manager · Enterprise Platforms · Delivery Governance**
 
-I work across complex technology delivery, enterprise platforms, governance, and applied AI.
-
-My focus is turning fragmented initiatives into clearer priorities, ownership, dependencies, decisions, and execution. Alongside enterprise delivery work, I build focused software products through SynapseWorks.
+I turn complex technology programmes into clear priorities, ownership and delivery decisions. Alongside enterprise work, I build and ship open-source software through SynapseWorks.
 
 <p align="left">
   <a href="https://www.linkedin.com/in/lucianirimie/">
-    <img src="https://img.shields.io/badge/LinkedIn-Lucian%20Irimie-blue?logo=linkedin" />
+    <img src="https://img.shields.io/badge/LinkedIn-Lucian%20Irimie-blue?logo=linkedin" alt="Lucian Irimie on LinkedIn" />
   </a>
   <a href="https://lucianirimie.com">
-    <img src="https://img.shields.io/badge/Website-lucianirimie.com-black?logo=google-chrome" />
+    <img src="https://img.shields.io/badge/Website-lucianirimie.com-black?logo=google-chrome" alt="Personal website: lucianirimie.com" />
   </a>
   <a href="https://synapseworks.org">
-    <img src="https://img.shields.io/badge/SynapseWorks-Products-purple?logo=github" />
+    <img src="https://img.shields.io/badge/SynapseWorks-Products-purple?logo=github" alt="Explore SynapseWorks products" />
   </a>
-  <img src="https://komarev.com/ghpvc/?username=lucianRME&label=Profile%20views&color=blue" />
+  <img src="https://komarev.com/ghpvc/?username=lucianRME&label=Profile%20views&color=blue" alt="GitHub profile view counter for lucianRME" />
 </p>
 
----
+## What I do
 
-## What I work on
+- **Enterprise platforms & transformation** — connect business outcomes, platform strategy and organisational change.
+- **Delivery governance** — make dependencies, risks and release readiness visible across teams; shape operating models that support execution.
+- **Applied AI** — explore practical adoption in delivery and workflow design, with attention to governance and operational value.
+- **Hands-on development** — take focused products from requirements and architecture through release, documentation and support.
 
-- **Enterprise delivery** — priorities, dependencies, governance, risk, and cross-team execution
-- **Platform operating models** — ways of working that improve delivery without unnecessary process
-- **Technology transformation** — connecting business outcomes, engineering delivery, and organisational change
-- **Applied AI** — practical uses of AI in delivery, governance, and workflow design
-- **Product building** — privacy-conscious software for mobile, browser, and enterprise workflows
-
----
-
-## Selected product work
+## Selected work
 
 ### RME: Private PDF Scanner
 
-Open-source, privacy-first Android scanner with multilingual on-device OCR, full-library search, searchable PDFs, migration and portable backup.
+> **Turn paper into searchable PDFs. Keep your document library on your device.**
 
-- Multilingual on-device OCR
-- Full-library OCR search and jump-to-page
-- OCR review, correction and batch recognition
-- Searchable PDFs
-- No ads, tracking or RME account
-- No `INTERNET` permission requested by RME
-- Available on Google Play and GitHub
+An open-source Android scanner with multilingual on-device OCR and search across a local document library. Portable backups let you move your library; Share-Safe copies let you redact details before sharing.
 
-[GitHub](https://github.com/lucianRME/rme-pdf-scanner) · [Product page](https://synapseworks.org/rme-pdf-scanner/)
+No RME account, document backend, ads or RME analytics. Built with **Kotlin and Jetpack Compose**.
+
+[Source code](https://github.com/lucianRME/rme-pdf-scanner) · [Product & privacy details](https://synapseworks.org/rme-pdf-scanner/) · [Google Play](https://play.google.com/store/apps/details?id=org.synapseworks.pageharbor)
 
 ### Submit Guard
 
-A Chrome extension that helps prevent accidental form submissions before they happen.
+An open-source Chrome extension that adds a pause before form submissions on sites you explicitly enable. Review and confirm before sending, with local settings and no extension analytics or backend.
 
-Built around a simple principle: useful protection without tracking or unnecessary data collection.
-
-[Product page](https://synapseworks.org/products/browser-tools/)
+[Source code](https://github.com/lucianRME/Submit-Guard-Confirm-Before-Submit) · [Product page](https://synapseworks.org/products/submit-guard/) · [Browser tools](https://synapseworks.org/products/browser-tools/)
 
 ### SynapseWorks
 
-SynapseWorks is where I build and publish focused software across Chrome, Android, and enterprise workflows.
+My independent software portfolio, spanning Android documents, browser safeguards and early-stage Jira tools for decision capture and backlog refinement. Public documentation explains each product's workflows and privacy boundaries.
 
-Earlier product work also explored Atlassian/Jira tooling for decision capture and backlog refinement.
+[Explore the portfolio](https://synapseworks.org/) · [Documentation on GitHub](https://github.com/lucianRME/SynapseWorks)
 
-[Explore SynapseWorks](https://synapseworks.org/)
+## Technology & expertise
 
----
+- **Development:** Kotlin · Android · Jetpack Compose · Python
+- **Platforms & tooling:** Jira / Atlassian · GitHub · Azure · Cloudflare
+- **Delivery & leadership:** Programme governance · Cross-team delivery · Platform operating models · Technology transformation · AI adoption
 
-## Technology
+## Get in touch
 
-I work across delivery platforms, cloud services, automation, mobile development, and AI-enabled workflows.
+For conversations about enterprise platforms, technology delivery, applied AI or open-source work:
 
-`Jira` · `Atlassian` · `GitHub` · `Kotlin` · `Android` · `Jetpack Compose` · `Python` · `Azure` · `Cloudflare`
-
----
-
-## Current interests
-
-- Enterprise AI adoption and governance
-- Platform transformation and operating models
-- Delivery systems that improve visibility without creating bureaucracy
-- Building small, useful software products with clear privacy boundaries
-
----
-
-## Connect
-
-- [LinkedIn](https://www.linkedin.com/in/lucianirimie/)
-- [lucianirimie.com](https://lucianirimie.com)
-- [SynapseWorks](https://synapseworks.org)
-- [RME: Private PDF Scanner on GitHub](https://github.com/lucianRME/rme-pdf-scanner)
+[LinkedIn](https://www.linkedin.com/in/lucianirimie/) · [lucianirimie.com](https://lucianirimie.com) · [SynapseWorks](https://synapseworks.org)
