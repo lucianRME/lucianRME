@@ -28,13 +28,13 @@ I turn complex technology programmes into clear priorities, ownership and delive
 
 ### RME: Private PDF Scanner
 
-> **Turn paper into searchable PDFs. Keep your document library on your device.**
+> **Turn paper into documents you can search, edit, and share.**
 
-An open-source Android scanner with multilingual on-device OCR and search across a local document library. Portable backups let you move your library; Share-Safe copies let you redact details before sharing.
+RME is an open-source Android scanner with on-device text recognition. Split an open book into two pages, export a printed table as CSV, or turn a scan into an editable Word document. You can also fill PDF forms, add a handwritten signature, and redact sensitive details before sharing.
 
 No RME account, document backend, ads or RME analytics. Built with **Kotlin and Jetpack Compose**.
 
-[Source code](https://github.com/lucianRME/rme-pdf-scanner) · [Product & privacy details](https://synapseworks.org/rme-pdf-scanner/) · [Google Play](https://play.google.com/store/apps/details?id=org.synapseworks.pageharbor)
+[Source code](https://github.com/lucianRME/rme-pdf-scanner) · [Latest GitHub release](https://github.com/lucianRME/rme-pdf-scanner/releases/latest) · [Product & privacy details](https://synapseworks.org/rme-pdf-scanner/) · [Google Play](https://play.google.com/store/apps/details?id=org.synapseworks.pageharbor)
 
 ### Submit Guard
 
