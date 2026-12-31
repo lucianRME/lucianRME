@@ -4,7 +4,7 @@ I build privacy-first Android and browser tools at [SynapseWorks](https://synaps
 
 [![RME Private PDF Scanner on Android. Search a scan offline and choose which matches to redact.](https://raw.githubusercontent.com/lucianRME/rme-pdf-scanner/main/assets/github/RME-GitHub-Preview.png)](https://github.com/lucianRME/rme-pdf-scanner)
 
-[RME 1.10.0](https://github.com/lucianRME/rme-pdf-scanner/releases/tag/v1.10.0) is on GitHub. I made the page larger in review and added four edge handles alongside the corners. A single scan can go straight into the editable library. [Compare the screenshots and exports](https://synapseworks.org/rme-pdf-scanner/?utm_source=github&utm_medium=profile&utm_campaign=rme_1100#difference). The Google Play update is in review.
+[RME 1.10.0](https://github.com/lucianRME/rme-pdf-scanner/releases/tag/v1.10.0) is on GitHub. I made the page larger in review and added four edge handles alongside the corners. A single scan can go straight into the editable library. [Compare the screenshots and exports](https://synapseworks.org/rme-pdf-scanner/?utm_source=github&utm_medium=profile&utm_campaign=rme_1100#difference). Version 1.10.0 is also available on Google Play.
 
 A name appears three times in a scanned document. You want to hide two mentions and keep the third. RME lets you choose the matches, review each page and share a separate PDF while keeping the original.
 
